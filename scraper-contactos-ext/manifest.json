@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Scraper de Contactos",
+  "version": "1.0",
+  "description": "Extrae números de teléfono de listas y los prepara para Excel.",
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"], 
+      "js": ["content.js"]
+    }
+  ]
+}
